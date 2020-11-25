@@ -6,7 +6,7 @@
 |Item(`string` name, `int` level, `int` value, `ItemRarity` rarity, `string` itemPrefabName)|Makes an item with all basic stats set|
 |Item(`ItemData` itemData, `bool` loadModel)|Creats an item from ItemData|
 
-Note: **Try using the [ItemManager]() instead of the item constructors**
+Note: **Try using the [ItemManager](https://github.com/3Pixel-Organization/Team-4/wiki/ItemManager#create-an-item) instead of the item constructors**
 
 ## Properties
 |Type|Name|Description|
