@@ -86,7 +86,7 @@ void DoSomething(){
 ```cs
 void SomethingHappend()
 {
-	GameEvents.current.eventChategory.event();	
+	GameEvents.current.eventChategory.SomethingHappend();	
 }
 ```
 
