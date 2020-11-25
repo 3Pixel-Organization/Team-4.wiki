@@ -1,2 +1,4 @@
 # Welcome to the Team-4 wiki!
-This wiki contains info on how to use systems
+This is the documentation for the team-4 game neon ninja
+
+It is made to help you use systems in the game
