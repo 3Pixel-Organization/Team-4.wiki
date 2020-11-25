@@ -1,4 +1,2 @@
 # Welcome to the Team-4 wiki!
-
-
-## Using EventSystem
+This wiki contains info on how to use systems
