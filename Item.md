@@ -11,3 +11,5 @@
 |Sprite|sprite|The sprite is auto set from the itemPrefab|
 
 Work in progress...
+
+Created by @lolmanQ
