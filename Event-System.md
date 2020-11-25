@@ -90,4 +90,4 @@ void SomethingHappend()
 }
 ```
 
-Created my @lolmanQ
+Created by @lolmanQ
