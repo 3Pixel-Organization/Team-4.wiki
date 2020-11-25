@@ -90,4 +90,18 @@ void SomethingHappend()
 }
 ```
 
+## Create an event
+
+```cs
+public class EventChategory
+{
+	public event Action OnSomethingHappend;
+	public void SomethingHappend()
+	{
+		OnSomethingHappend?.Invoke();
+	}
+}
+```
+
+
 Created by @lolmanQ
