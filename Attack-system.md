@@ -2,14 +2,14 @@
 
 # Attack system. Basic understanding
 The attack system is for attacking objects
-## IDamageable
+# IDamageable
 This interface contains the definition for the damage method
 |Method|Description|Returns|
 |:--|:--|:--|
 |Damage(`Attack` attack)|Used to damage an object|`AttackResponse`|
 
-## Attack
-### Constructor
+# Attack
+## Constructor
 |Constructor|Description|
 |:--|:--|
 |Attack(`float` damage)|Auto generates attack from damage|
@@ -17,7 +17,7 @@ This interface contains the definition for the damage method
 |Attack(`float` damage, `AttackType` type)|Creates an attack with the values, self = null|
 |Attack(`float` damage, `AttackType` type, `GameObject` Self)|Creates an attack with the values|
 
-### Properties
+## Properties
 |Type|Name|Description|
 |:--|:--|:--|
 |`float`|Damage|The amount of damage|
