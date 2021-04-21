@@ -9,6 +9,7 @@ This interface contains the definition for the damage method
 |Damage(`Attack` attack)|Used to damage an object|`AttackResponse`|
 
 # Attack
+Attack supports multiplication with floats and = > operations 
 ## Constructor
 |Constructor|Description|
 |:--|:--|
